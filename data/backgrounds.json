@@ -1,0 +1,54 @@
+{
+  "book": "MTH #3: Mummies in the Morning",
+  "backgrounds": [
+    {
+      "id": "bg01_frog_creek_morning",
+      "name": "프로그 크릭 아침 참나무 숲 & 나무집",
+      "role": "Ch.1 · Ch.10 (아침 햇살 숲 · 바닥 해치 나무집)",
+      "image": "assets/backgrounds/bg01_frog_creek_morning.jpg",
+      "prompt": "CRITICAL LAYOUT: Left 84% of the 16:9 canvas holds the clean multi-panel reference sheet; Right 16% of the entire 16:9 canvas is a COMPLETELY EMPTY pure solid white (#FFFFFF) blank margin for watermark isolation (ZERO art, ZERO borders, ZERO text in the right 16%). Ultra-realistic 35mm Kodak live-action cinema production reference sheet, natural film grain, authentic skin and fabric textures, neutral studio lighting, strictly NO anime, NO cartoon, NO illustration, NO CGI look, NO text labels or watermarks in the art area. 4-panel architectural & environment reference sheet (2x2 grid on left 84%): Top-Left: Bright late-morning sunlit Frog Creek Pennsylvania oak woods footpath with dappled golden light; Top-Right: Tallest ancient oak tree with the rustic wooden Magic Tree House perched high in branches and rope ladder hanging strictly from the underside floor opening; Bottom-Left: Rustic wooden Magic Tree House interior with ONE open square side window, ONE square wooden FLOOR OPENING (trapdoor) for the rope ladder, glowing carved 'M' on floorboards, and old books; Bottom-Right: Close-up of an open ancient Egypt hardcover book with a green silk bookmark resting beside a gold 'M' medallion on wooden floorboards. EMPTY of people."
+    },
+    {
+      "id": "bg02_egypt_desert_pyramid",
+      "name": "고대 이집트 사막 · 대피라미드 · 나일강 야자수",
+      "role": "Ch.1~3 · Ch.9 (야자수 나무집 · 사막 · 피라미드 외관)",
+      "image": "assets/backgrounds/bg02_egypt_desert_pyramid.jpg",
+      "prompt": "CRITICAL LAYOUT: Left 84% of the 16:9 canvas holds the clean multi-panel reference sheet; Right 16% of the entire 16:9 canvas is a COMPLETELY EMPTY pure solid white (#FFFFFF) blank margin for watermark isolation (ZERO art, ZERO borders, ZERO text in the right 16%). Ultra-realistic 35mm Kodak live-action cinema production reference sheet, natural film grain, authentic skin and fabric textures, neutral studio lighting, strictly NO anime, NO cartoon, NO illustration, NO CGI look, NO text labels or watermarks in the art area. 4-panel historical ancient Egypt environment reference sheet (2x2 grid on left 84%): Top-Left: Towering blinding-white polished limestone ancient Egyptian Great Pyramid rising against vivid blue morning sky over golden desert dunes; Top-Right: Grove of tall date-palm trees beside the sparkling blue Nile River with the rustic wooden Magic Tree House nestled high in a palm tree and rope ladder hanging strictly from its underside floor opening; Bottom-Left: Scorching sunlit desert sand path leading directly toward the massive dark triangular stone entrance of the Great Pyramid; Bottom-Right: Wide panoramic vista of ancient Nile riverbanks, lush reeds, palm groves, and distant pyramids. EMPTY of people."
+    },
+    {
+      "id": "bg03_pyramid_entrance_passage",
+      "name": "피라미드 내부 횃불 석조 통로 & 계단",
+      "role": "Ch.3 · Ch.4 · Ch.9 (어두운 석조 복도 · 횃불 · 계단)",
+      "image": "assets/backgrounds/bg03_pyramid_entrance_passage.jpg",
+      "prompt": "CRITICAL LAYOUT: Left 84% of the 16:9 canvas holds the clean multi-panel reference sheet; Right 16% of the entire 16:9 canvas is a COMPLETELY EMPTY pure solid white (#FFFFFF) blank margin for watermark isolation (ZERO art, ZERO borders, ZERO text in the right 16%). Ultra-realistic 35mm Kodak live-action cinema production reference sheet, natural film grain, authentic skin and fabric textures, neutral studio lighting, strictly NO anime, NO cartoon, NO illustration, NO CGI look, NO text labels or watermarks in the art area. 4-panel historical ancient Egyptian pyramid interior passage reference sheet (2x2 grid on left 84%): Top-Left: Cool dark monumental limestone entrance tunnel inside the pyramid with blinding desert sunlight framing the doorway behind; Top-Right: Narrow ancient stone corridor lit by flickering wall-mounted resin torches casting long warm amber shadows across rough sandstone blocks; Bottom-Left: Steep ancient stone staircase descending deeper into mysterious shadowed chambers inside the pyramid; Bottom-Right: Mysterious stone archway and dust motes floating in torchlight beams. EMPTY of people."
+    },
+    {
+      "id": "bg04_hieroglyph_chamber",
+      "name": "상형문자 석실 (배 · 항아리 · 천 · 계단 4대 상형문자)",
+      "role": "Ch.5 · Ch.6 (벽면 상형문자 해독 석실)",
+      "image": "assets/backgrounds/bg04_hieroglyph_chamber.jpg",
+      "prompt": "CRITICAL LAYOUT: Left 84% of the 16:9 canvas holds the clean multi-panel reference sheet; Right 16% of the entire 16:9 canvas is a COMPLETELY EMPTY pure solid white (#FFFFFF) blank margin for watermark isolation (ZERO art, ZERO borders, ZERO text in the right 16%). Ultra-realistic 35mm Kodak live-action cinema production reference sheet, natural film grain, authentic skin and fabric textures, neutral studio lighting, strictly NO anime, NO cartoon, NO illustration, NO CGI look, NO text labels or watermarks in the art area. 4-panel ancient Egyptian pyramid chamber reference sheet (2x2 grid on left 84%): Top-Left: Grand torchlit limestone chamber with deeply carved painted Egyptian hieroglyphs lining the towering stone walls; Top-Right: Clear close-up of the ancient sandstone wall showing four distinct carved Egyptian hieroglyph symbols in a row: a boat, a water pitcher/jug, a folded cloth, and a stepped stairway; Bottom-Left: Flickering warm amber torchlight reflecting off sandstone floor slabs and a gleaming gold Egyptian royal scepter resting on the stone; Bottom-Right: Wide chamber perspective showing dark arched doorways leading deeper into the pyramid. EMPTY of people."
+    },
+    {
+      "id": "bg05_false_burial_room",
+      "name": "가짜 매장실 & 사자의 서(Book of the Dead) 두루마리",
+      "role": "Ch.7 (보물 방 · 황금 항아리 속 두루마리)",
+      "image": "assets/backgrounds/bg05_false_burial_room.jpg",
+      "prompt": "CRITICAL LAYOUT: Left 84% of the 16:9 canvas holds the clean multi-panel reference sheet; Right 16% of the entire 16:9 canvas is a COMPLETELY EMPTY pure solid white (#FFFFFF) blank margin for watermark isolation (ZERO art, ZERO borders, ZERO text in the right 16%). Ultra-realistic 35mm Kodak live-action cinema production reference sheet, natural film grain, authentic skin and fabric textures, neutral studio lighting, strictly NO anime, NO cartoon, NO illustration, NO CGI look, NO text labels or watermarks in the art area. 4-panel ancient Egyptian False Burial Chamber reference sheet (2x2 grid on left 84%): Top-Left: Cold drafty limestone treasure chamber packed with ancient Egyptian funerary goods: carved wooden model boat, gleaming gold plates, alabaster jars, painted wooden chests, and gilt chairs; Top-Right: Close-up of a tall hammered-gold Egyptian jug with an ancient rolled papyrus scroll (Book of the Dead) wrapped inside a folded linen cloth; Bottom-Left: Unrolled ancient papyrus scroll covered in crisp black and red Egyptian hieroglyphs and painted afterlife vignettes; Bottom-Right: Open stone doorway at the back of the treasure room radiating a cold mysterious draft and faint golden glow. EMPTY of people."
+    },
+    {
+      "id": "bg06_true_burial_chamber",
+      "name": "후테피 여왕의 진짜 매장실 (황금 석관)",
+      "role": "Ch.7 · Ch.8 (황금 상자/석관이 빛나는 내실)",
+      "image": "assets/backgrounds/bg06_true_burial_chamber.jpg",
+      "prompt": "CRITICAL LAYOUT: Left 84% of the 16:9 canvas holds the clean multi-panel reference sheet; Right 16% of the entire 16:9 canvas is a COMPLETELY EMPTY pure solid white (#FFFFFF) blank margin for watermark isolation (ZERO art, ZERO borders, ZERO text in the right 16%). Ultra-realistic 35mm Kodak live-action cinema production reference sheet, natural film grain, authentic skin and fabric textures, neutral studio lighting, strictly NO anime, NO cartoon, NO illustration, NO CGI look, NO text labels or watermarks in the art area. 4-panel ancient Egyptian inner True Burial Chamber reference sheet (2x2 grid on left 84%): Top-Left: Silent sacred limestone burial chamber completely bare except for a long gleaming carved gold sarcophagus (box) resting on a stone dais in the center; Top-Right: Warm mystical golden light radiating softly from the intricately engraved gold coffin lid inside the shadowed stone room; Bottom-Left: Heavy carved stone walls covered in faded royal star-sky ceiling murals in deep lapis blue and gold; Bottom-Right: Low dramatic view of the heavy stone chamber doorway casting long cool blue shadows across the stone floor. EMPTY of people."
+    },
+    {
+      "id": "bg07_afterlife_golden_boat",
+      "name": "내세로 떠나는 황금빛 이집트 배 & 석조 탈출로",
+      "role": "Ch.8 · Ch.9 (여왕의 영원한 안식 · 비밀 계단 탈출)",
+      "image": "assets/backgrounds/bg07_afterlife_golden_boat.jpg",
+      "prompt": "CRITICAL LAYOUT: Left 84% of the 16:9 canvas holds the clean multi-panel reference sheet; Right 16% of the entire 16:9 canvas is a COMPLETELY EMPTY pure solid white (#FFFFFF) blank margin for watermark isolation (ZERO art, ZERO borders, ZERO text in the right 16%). Ultra-realistic 35mm Kodak live-action cinema production reference sheet, natural film grain, authentic skin and fabric textures, neutral studio lighting, strictly NO anime, NO cartoon, NO illustration, NO CGI look, NO text labels or watermarks in the art area. 4-panel cinematic ancient Egypt finale reference sheet (2x2 grid on left 84%): Top-Left: Ethereal carved cedar-and-gold ancient Egyptian funerary boat gliding softly through luminous golden-white heavenly mist toward the Next Life; Top-Right: Secret hidden stone staircase inside the pyramid revealed behind a sliding limestone wall block; Bottom-Left: Blinding golden desert morning sunlight pouring into a dark stone exit tunnel leading back outside to the palms; Bottom-Right: Tranquil sunlit ancient Egyptian palm oasis beside the Nile with the Great Pyramid glowing golden in the distance. EMPTY of people."
+    }
+  ]
+}
